@@ -1,5 +1,6 @@
 #include "monitora_logs.hpp"
 #include <fstream>
+#include <string>
 
 /****
  * Função: Verifica existencia de arquivo
@@ -17,6 +18,6 @@
 bool verifica_arquivo_existe(const std::string& caminho) {
     std::ifstream arquivo(caminho.c_str());
     bool existe = arquivo.good();
-    arquivo.close(); // Fechando o arquivo
+    arquivo.close();  // Fechando o arquivo
     return existe;
 }

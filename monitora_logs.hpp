@@ -1,9 +1,9 @@
-#ifndef MONITORA_LOGS_HPP
-#define MONITORA_LOGS_HPP
+#ifndef MONITORA_LOGS_HPP_
+#define MONITORA_LOGS_HPP_
 
 #include <string>
 
-// Apenas avisa que existe, termina com ponto e vírgula!
+// Apenas avisa que existe, termina com ponto e virgula!
 bool verifica_arquivo_existe(const std::string& caminho);
 
-#endif
+#endif  // MONITORA_LOGS_HPP_
