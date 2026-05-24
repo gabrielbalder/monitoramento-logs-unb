@@ -124,15 +124,11 @@ bool compara_logs(const std::string& log1, const std::string& log2) {
 std::vector<std::string> merge_e_ordena_logs(
     const std::vector<std::string>& logs_antigos,
     const std::vector<std::string>& logs_novos) {
-    
     std::vector<std::string> resultado = logs_antigos;
-    
     // Insere os logs novos no final da lista antiga
     resultado.insert(resultado.end(), logs_novos.begin(), logs_novos.end());
-    
     // Ordena tudo usando a nossa funcao compara_logs
     std::sort(resultado.begin(), resultado.end(), compara_logs);
-    
     return resultado;
 }
 

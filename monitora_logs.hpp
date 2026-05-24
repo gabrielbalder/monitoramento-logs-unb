@@ -20,6 +20,5 @@ bool compara_logs(const std::string& log1, const std::string& log2);
 std::vector<std::string> merge_e_ordena_logs(
     const std::vector<std::string>& logs_antigos,
     const std::vector<std::string>& logs_novos);
-    
 #endif  // MONITORA_LOGS_HPP_
 
