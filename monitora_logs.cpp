@@ -163,7 +163,7 @@ bool escreve_logs(const std::string& caminho,
 /****
  * Função: processa_monitoramento
  * Descrição
- * Coordena a leitura, mesclagem e gravacao de todos os arquivos de log.
+ * Coordena a leitura, mesclagem e gravacao de arquivos de log.
  * Parâmetros
  * arquivo_config - caminho do arquivo texto contendo a lista de logs
  * Valor retornado
@@ -174,7 +174,28 @@ bool escreve_logs(const std::string& caminho,
  * return == true || return == false
  *******/
 bool processa_monitoramento(const std::string& arquivo_config) {
-    // Retorna true de proposito para a Fase Vermelha do TDD quebrar
+    // Se o logs.txt nao existir, aborta o sistema
+    if (!verifica_arquivo_existe(arquivo_config)) {
+        return false;
+    }
+    std::vector<std::string> arquivos = le_lista_logs(arquivo_config);
+    // Percorre cada arquivo listado no logs.txt
+    for (size_t i = 0; i < arquivos.size(); ++i) {
+        std::string log_atual = arquivos[i];
+        std::vector<std::string> logs_novos = le_lista_logs(log_atual);
+        std::string nome_total = gera_nome_arquivo_total(log_atual);
+        
+        std::vector<std::string> logs_antigos;
+        // Se o total_logX.txt ja existir, recupera os antigos dele
+        if (verifica_arquivo_existe(nome_total)) {
+            logs_antigos = le_lista_logs(nome_total);
+        }
+        // Faz o merge ordenado das duas listas usando nossa funcao ninja
+        std::vector<std::string> mesclados = merge_e_ordena_logs(
+            logs_antigos, logs_novos);
+        // Grava o resultado final ordenado de volta no disco
+        escreve_logs(nome_total, mesclados);
+    }
     return true;
 }
 
