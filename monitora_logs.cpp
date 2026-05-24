@@ -146,11 +146,21 @@ std::vector<std::string> merge_e_ordena_logs(
  * Assertiva de saida
  * return == true || return == false
  *******/
-bool escreve_logs(const std::string& caminho, const std::vector<std::string>& logs) {
-    // Retorna falso para a Fase Vermelha do TDD falhar
-    return false;
+bool escreve_logs(const std::string& caminho,
+                  const std::vector<std::string>& logs) {
+    std::ofstream arquivo(caminho.c_str());
+    if (!arquivo.is_open()) {
+        return false;
+    }
+    
+    // Grava cada linha do vetor no arquivo, adicionando uma quebra de linha
+    for (size_t i = 0; i < logs.size(); ++i) {
+        arquivo << logs[i] << "\n";
+    }
+    
+    arquivo.close();
+    return true;
 }
-
 
 
 
