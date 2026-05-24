@@ -59,9 +59,6 @@ TEST(MonitoraLogsTest, OrdenacaoCronologicaDatasIguais) {
     std::string log1 = "16/1/2026 13:27:46 Mesmo log";
     std::string log2 = "16/1/2026 13:27:46 Mesmo log";
     
-    // Forcando o erro no TDD: esperando TRUE quando o correto é FALSE
-    EXPECT_TRUE(compara_logs(log1, log2));
+    // Corrigido para a Fase Verde
+    EXPECT_FALSE(compara_logs(log1, log2));
 }
-
-
-
