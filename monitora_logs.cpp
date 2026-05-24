@@ -37,5 +37,15 @@ bool verifica_arquivo_existe(const std::string& caminho) {
  * return.size() >= 0
  *******/
 std::vector<std::string> le_lista_logs(const std::string& caminho) {
-    return std::vector<std::string>{"arquivo_falso.txt"};
+    std::vector<std::string> lista;
+    std::ifstream arquivo(caminho.c_str());
+    if (arquivo.is_open()) {
+        std::string linha;
+        while (std::getline(arquivo, linha)) {
+            lista.push_back(linha);
+        }
+        arquivo.close();  // Fechando o arquivo apos a leitura
+    }
+    return lista;
 }
+
