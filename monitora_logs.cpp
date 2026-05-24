@@ -78,7 +78,7 @@ std::string gera_nome_arquivo_total(const std::string& caminho) {
 /****
  * Função: compara_logs
  * Descrição
- * Compara as datas e horas de duas strings de log para ordenacao cronologica.
+ * Compara as datas de duas strings de log para ordenacao.
  * Parâmetros
  * log1 - primeira linha de log
  * log2 - segunda linha de log
@@ -93,11 +93,11 @@ bool compara_logs(const std::string& log1, const std::string& log2) {
     int d1 = 0, m1 = 0, y1 = 0, h1 = 0, min1 = 0, s1 = 0;
     int d2 = 0, m2 = 0, y2 = 0, h2 = 0, min2 = 0, s2 = 0;
 
-    // Extrai Dia, Mes, Ano, Hora, Minuto e Segundo usando o formato padrao do log
+    // Extrai Dia, Mes, Ano, Hora, Minuto e Segundo do log
     sscanf(log1.c_str(), "%d/%d/%d %d:%d:%d", &d1, &m1, &y1, &h1, &min1, &s1);
     sscanf(log2.c_str(), "%d/%d/%d %d:%d:%d", &d2, &m2, &y2, &h2, &min2, &s2);
 
-    // Comparacao em cascata do maior para o menor (Ano -> Mes -> Dia -> Hora -> Min -> Seg)
+    // Comparacao em cascata do maior para o menor
     if (y1 != y2) return y1 < y2;
     if (m1 != m2) return m1 < m2;
     if (d1 != d2) return d1 < d2;
@@ -105,5 +105,6 @@ bool compara_logs(const std::string& log1, const std::string& log2) {
     if (min1 != min2) return min1 < min2;
     return s1 < s2;
 }
+
 
 
