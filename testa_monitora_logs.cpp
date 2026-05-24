@@ -75,7 +75,6 @@ TEST(MonitoraLogsTest, MergeDeListasVazias) {
     std::vector<std::string> resultado = merge_e_ordena_logs(
         lista_vazia, lista_vazia);
     
-    // Sabotando o teste: dizendo que esperamos 1 item de resultado
-    EXPECT_EQ(resultado.size(), 1);
+    // Corrigido para a Fase Verde
+    EXPECT_EQ(resultado.size(), 0);
 }
-
