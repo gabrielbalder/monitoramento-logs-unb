@@ -58,7 +58,6 @@ TEST(MonitoraLogsTest, ProcessamentoFalhaSemArquivoConfig) {
 TEST(MonitoraLogsTest, OrdenacaoCronologicaDatasIguais) {
     std::string log1 = "16/1/2026 13:27:46 Mesmo log";
     std::string log2 = "16/1/2026 13:27:46 Mesmo log";
-    
     // Corrigido para a Fase Verde
     EXPECT_FALSE(compara_logs(log1, log2));
 }
