@@ -71,10 +71,8 @@ TEST(MonitoraLogsTest, GeraNomeTotalComCaminhoLinux) {
 
 TEST(MonitoraLogsTest, MergeDeListasVazias) {
     std::vector<std::string> lista_vazia;
-    
     std::vector<std::string> resultado = merge_e_ordena_logs(
         lista_vazia, lista_vazia);
-    
     // Corrigido para a Fase Verde
     EXPECT_EQ(resultado.size(), 0);
 }
