@@ -72,4 +72,23 @@ std::string gera_nome_arquivo_total(const std::string& caminho) {
     return "total_" + nome_arquivo;
 }
 
+/****
+ * Função: compara_logs
+ * Descrição
+ * Compara as datas e horas de duas strings de log para ordenacao cronologica.
+ * Parâmetros
+ * log1 - primeira linha de log
+ * log2 - segunda linha de log
+ * Valor retornado
+ * true se log1 for estritamente mais antigo que log2
+ * Assertiva de entrada
+ * log1.length() > 0 && log2.length() > 0
+ * Assertiva de saida
+ * return == true || return == false
+ *******/
+bool compara_logs(const std::string& log1, const std::string& log2) {
+    return false; // Retorno falso forçado para a Fase Vermelha
+}
+
+
 
