@@ -55,5 +55,13 @@ TEST(MonitoraLogsTest, ProcessamentoFalhaSemArquivoConfig) {
     EXPECT_FALSE(processa_monitoramento("logs_fantasma_master.txt"));
 }
 
+TEST(MonitoraLogsTest, OrdenacaoCronologicaDatasIguais) {
+    std::string log1 = "16/1/2026 13:27:46 Mesmo log";
+    std::string log2 = "16/1/2026 13:27:46 Mesmo log";
+    
+    // Forcando o erro no TDD: esperando TRUE quando o correto é FALSE
+    EXPECT_TRUE(compara_logs(log1, log2));
+}
+
 
 
