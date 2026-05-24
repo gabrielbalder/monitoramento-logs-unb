@@ -27,3 +27,20 @@ TEST(MonitoraLogsTest, OrdenacaoCronologicaDatasDiferentes) {
     // O sistema deve reconhecer que o dia 16 vem ANTES do dia 17
     EXPECT_TRUE(compara_logs(log_antigo, log_novo));
 }
+
+TEST(MonitoraLogsTest, MesclaEOrdenaDuasListas) {
+    // O antigo e do dia 17, o novo e do dia 16
+    std::vector<std::string> lista_antiga = {"17/1/2026 14:17:46 Log B"};
+    std::vector<std::string> lista_nova = {"16/1/2026 13:27:46 Log A"};
+    
+    std::vector<std::string> resultado = merge_e_ordena_logs(
+        lista_antiga, lista_nova);
+    
+    // O tamanho total deve ser 2
+    EXPECT_EQ(resultado.size(), 2);
+    // O Log A (dia 16) deve ser empurrado para a primeira posicao!
+    if (resultado.size() > 0) {
+        EXPECT_EQ(resultado[0], "16/1/2026 13:27:46 Log A");
+    }
+}
+

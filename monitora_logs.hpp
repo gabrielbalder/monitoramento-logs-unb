@@ -16,5 +16,10 @@ std::string gera_nome_arquivo_total(const std::string& caminho);
 // Retorna true se log1 for mais antigo que log2.
 bool compara_logs(const std::string& log1, const std::string& log2);
 
+// Mescla duas listas de logs e retorna uma lista ordenada cronologicamente.
+std::vector<std::string> merge_e_ordena_logs(
+    const std::vector<std::string>& logs_antigos,
+    const std::vector<std::string>& logs_novos);
+    
 #endif  // MONITORA_LOGS_HPP_
 

@@ -106,5 +106,26 @@ bool compara_logs(const std::string& log1, const std::string& log2) {
     return s1 < s2;
 }
 
+/****
+ * Função: merge_e_ordena_logs
+ * Descrição
+ * Junta duas listas de logs e ordena cronologicamente.
+ * Parâmetros
+ * logs_antigos - vetor com os logs ja existentes
+ * logs_novos - vetor com os logs recem lidos
+ * Valor retornado
+ * vetor unico ordenado
+ * Assertiva de entrada
+ * true
+ * Assertiva de saida
+ * return.size() == logs_antigos.size() + logs_novos.size()
+ *******/
+std::vector<std::string> merge_e_ordena_logs(
+    const std::vector<std::string>& logs_antigos,
+    const std::vector<std::string>& logs_novos) {
+    // Retorna vazio para a Fase Vermelha do TDD falhar
+    return std::vector<std::string>();
+}
+
 
 
