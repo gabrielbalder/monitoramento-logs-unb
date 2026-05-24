@@ -184,7 +184,6 @@ bool processa_monitoramento(const std::string& arquivo_config) {
         std::string log_atual = arquivos[i];
         std::vector<std::string> logs_novos = le_lista_logs(log_atual);
         std::string nome_total = gera_nome_arquivo_total(log_atual);
-        
         std::vector<std::string> logs_antigos;
         // Se o total_logX.txt ja existir, recupera os antigos dele
         if (verifica_arquivo_existe(nome_total)) {
