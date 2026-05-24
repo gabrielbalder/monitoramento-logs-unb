@@ -132,6 +132,26 @@ std::vector<std::string> merge_e_ordena_logs(
     return resultado;
 }
 
+/****
+ * Função: escreve_logs
+ * Descrição
+ * Grava um vetor de strings em um arquivo de texto.
+ * Parâmetros
+ * caminho - string com o caminho do arquivo destino
+ * logs - vetor contendo as linhas de log
+ * Valor retornado
+ * true se gravou com sucesso, false caso contrario
+ * Assertiva de entrada
+ * caminho.length() > 0
+ * Assertiva de saida
+ * return == true || return == false
+ *******/
+bool escreve_logs(const std::string& caminho, const std::vector<std::string>& logs) {
+    // Retorna falso para a Fase Vermelha do TDD falhar
+    return false;
+}
+
+
 
 
 
