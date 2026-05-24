@@ -152,12 +152,10 @@ bool escreve_logs(const std::string& caminho,
     if (!arquivo.is_open()) {
         return false;
     }
-    
     // Grava cada linha do vetor no arquivo, adicionando uma quebra de linha
     for (size_t i = 0; i < logs.size(); ++i) {
         arquivo << logs[i] << "\n";
     }
-    
     arquivo.close();
     return true;
 }

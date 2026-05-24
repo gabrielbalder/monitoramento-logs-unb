@@ -45,7 +45,6 @@ TEST(MonitoraLogsTest, MesclaEOrdenaDuasListas) {
 TEST(MonitoraLogsTest, EscreveLogsNoArquivo) {
     std::string nome_temp = "teste_saida.txt";
     std::vector<std::string> logs_para_gravar = {"Linha 1", "Linha 2"};
-    
     // A função tem que conseguir gravar e retornar verdadeiro
     EXPECT_TRUE(escreve_logs(nome_temp, logs_para_gravar));
 }
