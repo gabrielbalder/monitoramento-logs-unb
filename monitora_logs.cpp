@@ -49,3 +49,21 @@ std::vector<std::string> le_lista_logs(const std::string& caminho) {
     return lista;
 }
 
+/****
+ * Função: gera_nome_arquivo_total
+ * Descrição
+ * Extrai o nome base de um caminho de arquivo e prefixa com "total_".
+ * Parâmetros
+ * caminho - string com o caminho do arquivo original
+ * Valor retornado
+ * string com o novo nome do arquivo
+ * Assertiva de entrada
+ * caminho.length() > 0
+ * Assertiva de saida
+ * return.length() > 6
+ *******/
+std::string gera_nome_arquivo_total(const std::string& caminho) {
+    // Retorna algo errado para a fase vermelha do TDD
+    return "nome_errado.txt";
+}
+
