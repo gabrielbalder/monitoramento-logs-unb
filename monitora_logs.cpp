@@ -56,14 +56,20 @@ std::vector<std::string> le_lista_logs(const std::string& caminho) {
  * Parâmetros
  * caminho - string com o caminho do arquivo original
  * Valor retornado
- * string com o novo nome do arquivo
+ * string com o novo nome do arquivo prefixado com total_
  * Assertiva de entrada
  * caminho.length() > 0
  * Assertiva de saida
  * return.length() > 6
  *******/
 std::string gera_nome_arquivo_total(const std::string& caminho) {
-    // Retorna algo errado para a fase vermelha do TDD
-    return "nome_errado.txt";
+    std::string nome_arquivo = caminho;
+    // Encontra a ultima barra (suporta tanto Windows \ quanto Linux /)
+    size_t pos = caminho.find_last_of("\\/");
+    if (pos != std::string::npos) {
+        nome_arquivo = caminho.substr(pos + 1);
+    }
+    return "total_" + nome_arquivo;
 }
+
 
