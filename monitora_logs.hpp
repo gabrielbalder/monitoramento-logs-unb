@@ -24,6 +24,11 @@ std::vector<std::string> merge_e_ordena_logs(
     // Escreve um vetor de logs em um arquivo especificado.
 bool escreve_logs(const std::string& caminho,
                   const std::vector<std::string>& logs);
+
+// Funcao principal que coordena o monitoramento e ordenacao dos logs.
+bool processa_monitoramento(const std::string& arquivo_config);
+
 #endif  // MONITORA_LOGS_HPP_
+
 
 

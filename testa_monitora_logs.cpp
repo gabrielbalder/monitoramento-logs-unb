@@ -49,4 +49,11 @@ TEST(MonitoraLogsTest, EscreveLogsNoArquivo) {
     EXPECT_TRUE(escreve_logs(nome_temp, logs_para_gravar));
 }
 
+TEST(MonitoraLogsTest, ProcessamentoFalhaSemArquivoConfig) {
+    // Tenta iniciar o sistema com um arquivo logs.txt que nao existe
+    // O sistema deve retornar false (falha)
+    EXPECT_FALSE(processa_monitoramento("logs_fantasma_master.txt"));
+}
+
+
 

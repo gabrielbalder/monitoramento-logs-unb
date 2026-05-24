@@ -160,6 +160,24 @@ bool escreve_logs(const std::string& caminho,
     return true;
 }
 
+/****
+ * Função: processa_monitoramento
+ * Descrição
+ * Coordena a leitura, mesclagem e gravacao de todos os arquivos de log.
+ * Parâmetros
+ * arquivo_config - caminho do arquivo texto contendo a lista de logs
+ * Valor retornado
+ * true se executou com sucesso, false se o arquivo config falhar
+ * Assertiva de entrada
+ * arquivo_config.length() > 0
+ * Assertiva de saida
+ * return == true || return == false
+ *******/
+bool processa_monitoramento(const std::string& arquivo_config) {
+    // Retorna true de proposito para a Fase Vermelha do TDD quebrar
+    return true;
+}
+
 
 
 
