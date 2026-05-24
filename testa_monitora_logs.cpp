@@ -65,7 +65,6 @@ TEST(MonitoraLogsTest, OrdenacaoCronologicaDatasIguais) {
 TEST(MonitoraLogsTest, GeraNomeTotalComCaminhoLinux) {
     // Simulando um caminho estilo Linux/Mac
     std::string resultado = gera_nome_arquivo_total("/var/logs/log2.txt");
-    
     // Corrigido para a Fase Verde
     EXPECT_EQ(resultado, "total_log2.txt");
 }
